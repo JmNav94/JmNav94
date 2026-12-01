@@ -7,7 +7,7 @@
   - [Windows-Security-Controls-Lab](https://github.com/JmNav94/Windows-Security-Controls)
   - [Windows-Active-Directory-Lab](https://github.com/JmNav94/Active-Directory-Lab)
   - [Windows-Group-Policy-Lab](https://github.com/JmNav94/Active-Directory-Group-Policy-Tickets-Lab)
-  - [Windows-Default-Printer-Lab](https://github.com/JmNav94/Default-Printer-Lab/tree/main).
+  - [Windows-Default-Printer-Lab](https://github.com/JmNav94/Default-Printer-Lab/tree/main)
  
 
 <h2> Certifications </h2>
