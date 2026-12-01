@@ -8,6 +8,7 @@
   - [Windows-Active-Directory-Lab](https://github.com/JmNav94/Active-Directory-Lab)
   - [Windows-Group-Policy-Lab](https://github.com/JmNav94/Active-Directory-Group-Policy-Tickets-Lab)
   - [Windows-Default-Printer-Lab](https://github.com/JmNav94/Default-Printer-Lab/tree/main)
+  - [Windows-Suspicious-Email-Lab](https://github.com/JmNav94/Suspicious-Email-Lab/tree/main)
  
 
 <h2> Certifications </h2>
